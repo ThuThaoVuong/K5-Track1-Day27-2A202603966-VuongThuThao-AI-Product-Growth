@@ -112,8 +112,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 2. Trả lời sếp (3 dòng)
 
-<!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
-
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L2 – Weekly Retention, cohort 3 hiện đạt 49%, màu XÁM do chưa có baseline ngưỡng được xác lập. Đây là chỉ số cần ưu tiên thu thập và phân tích.
+- Luật chạy đầu tiên: Luật 1 – O3, vì chi phí AI của nhóm 10% người trả phí dùng nhiều nhất đạt 85.000đ/người/tháng, vượt ngưỡng đỏ 69.300đ và mẫu ước tính đạt 61 người.
+- Tôi sẽ KHÔNG: Tiếp tục mở rộng quảng cáo để thu hút thêm người dùng nặng khi chi phí AI của nhóm này chưa được kiểm soát.
