@@ -21,9 +21,9 @@ Các ngưỡng được xây dựng từ kinh tế đơn vị trong Khối 1 và
 ## Phép tính TỰ TÍNH
 
 ### L1
-- Tỷ lệ Activation quan sát ban đầu: 34%.
+- Activation Rate quan sát ban đầu: 34%.
 - Chọn mức giảm cho phép trước khi cảnh báo: 4 điểm phần trăm (giả định quản trị).
-- Ngưỡng đỏ: 34% - 4% = 30%.
+- Ngưỡng đỏ: 34 - 4 = 30%.
 - Ngưỡng xanh: từ 35% trở lên.
 - Ngưỡng vàng: từ 30% đến dưới 35%.
 - Ngưỡng đỏ: dưới 30%.
@@ -31,49 +31,49 @@ Các ngưỡng được xây dựng từ kinh tế đơn vị trong Khối 1 và
 ### L2
 - W1 Retention quan sát ở cohort 3: 49%.
 - Chọn mức giảm cho phép trước khi cảnh báo: 4 điểm phần trăm (giả định quản trị).
-- Ngưỡng đỏ: 49% - 4% = 45%.
+- Ngưỡng đỏ: 49 - 4 = 45%.
 - Ngưỡng xanh: từ 55% trở lên.
 - Ngưỡng vàng: từ 45% đến dưới 55%.
 - Ngưỡng đỏ: dưới 45%.
 
 ### O2
-- Giá gói thuê bao tháng: 99.000đ.
-- CAC: 420.000đ.
-- Để hoàn vốn trong 6 tháng, phần đóng góp tối thiểu mỗi tháng là: 420.000đ / 6 = 70.000đ.
-- Chi phí AI tối đa để đạt mục tiêu trên: 99.000đ - 70.000đ = 29.000đ.
-- Để hoàn vốn trong 8 tháng, phần đóng góp mỗi tháng là: 420.000đ / 8 = 52.500đ.
-- Chi phí AI tương ứng: 99.000đ - 52.500đ = 46.500đ.
-- Vì vậy, ngưỡng xanh là ≤ 29.000đ; vàng là > 29.000đ đến 46.500đ; đỏ là > 46.500đ.
+- Giá gói thuê bao tháng: 99000đ.
+- CAC: 420000đ.
+- Phần đóng góp tối thiểu để hoàn vốn trong 6 tháng: 420000 / 6 = 70000đ.
+- Chi phí AI tối đa để đạt mục tiêu: 99000 - 70000 = 29000đ.
+- Phần đóng góp tối thiểu để hoàn vốn trong 8 tháng: 420000 / 8 = 52500đ.
+- Chi phí AI tương ứng: 99000 - 52500 = 46500đ.
+- Ngưỡng xanh: ≤ 29000đ; vàng: > 29000đ đến 46500đ; đỏ: > 46500đ.
 
 ### O3
-- Giá gói thuê bao tháng: 99.000đ.
-- Chọn mức đóng góp tối thiểu 40% giá gói cho vùng xanh (giả định quản trị): 99.000đ × 40% = 39.600đ.
-- Chi phí AI tối đa ở vùng xanh: 99.000đ - 39.600đ = 59.400đ.
-- Chọn mức đóng góp tối thiểu 30% giá gói cho vùng vàng (giả định quản trị): 99.000đ × 30% = 29.700đ.
-- Chi phí AI tương ứng: 99.000đ - 29.700đ = 69.300đ.
-- Vì vậy, ngưỡng xanh là ≤ 59.400đ; vàng là > 59.400đ đến 69.300đ; đỏ là > 69.300đ.
+- Giá gói thuê bao tháng: 99000đ.
+- Chọn phần đóng góp tối thiểu 40% giá gói cho vùng xanh (giả định quản trị): 99000 * 40 / 100 = 39600đ.
+- Chi phí AI tối đa ở vùng xanh: 99000 - 39600 = 59400đ.
+- Chọn phần đóng góp tối thiểu 30% giá gói cho vùng vàng (giả định quản trị): 99000 * 30 / 100 = 29700đ.
+- Chi phí AI tương ứng: 99000 - 29700 = 69300đ.
+- Ngưỡng xanh: ≤ 59400đ; vàng: > 59400đ đến 69300đ; đỏ: > 69300đ.
 
 ### O4
-- Chi phí AI trung bình hiện tại của một người dùng miễn phí: 2.500đ/tháng.
+- Chi phí AI trung bình hiện tại của một người dùng miễn phí: 2500đ/tháng.
 - Chọn biên độ tăng chi phí cho phép 20% (giả định quản trị).
-- Ngưỡng đỏ: 2.500đ × 120% = 3.000đ/tháng.
-- Vì vậy, ngưỡng xanh là ≤ 2.500đ; vàng là > 2.500đ đến 3.000đ; đỏ là > 3.000đ.
+- Ngưỡng đỏ: 2500 * 120 / 100 = 3000đ/tháng.
+- Ngưỡng xanh: ≤ 2500đ; vàng: > 2500đ đến 3000đ; đỏ: > 3000đ.
 
 ### G1
-- CAC: 420.000đ.
-- Giá thuê bao tháng: 99.000đ.
-- Chi phí AI trung bình mỗi người trả phí: 28.000đ/tháng.
-- Phần đóng góp mỗi tháng: 99.000đ - 28.000đ = 71.000đ.
-- Thời gian hoàn vốn CAC: 420.000đ / 71.000đ ≈ 5,92 tháng.
-- Mục tiêu hoàn vốn của công ty là không quá 6 tháng; vùng vàng là trên 6 đến 8 tháng; vùng đỏ là trên 8 tháng.
+- CAC: 420000đ.
+- Giá thuê bao tháng: 99000đ.
+- Chi phí AI trung bình mỗi người trả phí: 28000đ/tháng.
+- Phần đóng góp mỗi tháng: 99000 - 28000 = 71000đ.
+- Thời gian hoàn vốn CAC: 420000 / 71000 ≈ 5.92 tháng.
+- Ngưỡng xanh: ≤ 6 tháng; vàng: > 6 đến 8 tháng; đỏ: > 8 tháng.
 
 ### G2
-- Giá thuê bao tháng: 99.000đ.
-- Chi phí AI trung bình mỗi người trả phí: 28.000đ.
-- Phần đóng góp hiện tại: 99.000đ - 28.000đ = 71.000đ.
-- Phần đóng góp tối thiểu để hoàn vốn trong 6 tháng: 420.000đ / 6 = 70.000đ.
-- Phần đóng góp tương ứng với thời gian hoàn vốn 8 tháng: 420.000đ / 8 = 52.500đ.
-- Vì vậy, ngưỡng xanh là ≥ 70.000đ; vàng là từ 52.500đ đến dưới 70.000đ; đỏ là dưới 52.500đ.
+- Giá thuê bao tháng: 99000đ.
+- Chi phí AI trung bình mỗi người trả phí: 28000đ.
+- Phần đóng góp hiện tại: 99000 - 28000 = 71000đ.
+- Phần đóng góp tối thiểu để hoàn vốn trong 6 tháng: 420000 / 6 = 70000đ.
+- Phần đóng góp tương ứng với thời gian hoàn vốn 8 tháng: 420000 / 8 = 52500đ.
+- Ngưỡng xanh: ≥ 70000đ; vàng: từ 52500đ đến dưới 70000đ; đỏ: dưới 52500đ.
 
 ## Ghi chú
 
