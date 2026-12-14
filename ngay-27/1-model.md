@@ -1,31 +1,37 @@
 # Trạm 1 · Chốt mô hình và lấy bộ chỉ số
 
-Cách làm: [docs/03](../docs/03-tram-1-mo-hinh.md). Trả lời theo **thực tế hôm nay**, không theo kế hoạch năm sau. Giữ nguyên chữ trước dấu `:` để script đọc được.
+Cách làm: [docs/03](../docs/03-tram-1-mo-hinh.md). Trả lời theo thực tế hôm nay, không theo kế hoạch tương lai.
 
 ## Ba câu hỏi
 
-- Ai trả tiền: <!-- TODO: ai ký séc, ai bấm thanh toán HÔM NAY? Một cá nhân, một doanh nghiệp, hay một đối tác chia doanh thu? -->
-- Ai dùng: <!-- TODO: ai mở sản phẩm hằng ngày, hằng tuần? Có phải cùng người trả tiền không? -->
-- Chạm người dùng cuối: <!-- TODO: có bên trung gian không? Có thì bạn chạm người dùng cuối qua bề mặt cụ thể nào (app, cuộc gọi, dữ liệu, thương hiệu)? Không có trung gian thì ghi "Không có trung gian" và vì sao -->
+- Ai trả tiền: Người dùng cá nhân tự đăng ký và thanh toán gói thuê bao hằng tháng của Keeply với giá 99.000đ/tháng.
+
+- Ai dùng: Chính cá nhân đăng ký tài khoản sử dụng ứng dụng AI để ghi âm cuộc họp và tạo biên bản. Người trả tiền và người sử dụng là cùng một người.
+
+- Chạm người dùng cuối: Không có bên trung gian. Keeply tiếp cận trực tiếp người dùng thông qua ứng dụng di động/web, tài khoản đăng ký và hệ thống thanh toán.
 
 ## Câu chốt loại
 
-- Loại: <!-- TODO: chọn MỘT: B2C / B2B / B2B2C -->
-- Câu chốt: <!-- TODO: một câu có "vì". Mẫu: "Chúng tôi là B2B2C vì tiền đến từ [X], người dùng thật là khách của [X], và chúng tôi chạm được họ qua [bề mặt cụ thể]." -->
+- Loại: B2C
+- Câu chốt: Keeply hoạt động theo mô hình B2C vì cá nhân trực tiếp đăng ký, sử dụng và thanh toán dịch vụ AI ghi biên bản cuộc họp, không thông qua doanh nghiệp hoặc đối tác trung gian.
 
 ## Bộ chỉ số của mô hình: đo được hay chưa
 
-Chép **mọi** chỉ số trong slide "Bộ chỉ số B2C / B2B / B2B2C" của deck Day 27 (trên LMS), đúng bộ của loại bạn vừa chốt. Thêm dòng nếu cần. Cột "Trạng thái" chỉ dùng một trong ba cụm:
-
-- `Đo được hôm nay`: cột 3 ghi số nằm ở đâu (bảng nào, báo cáo nào, Khối 1 hay Khối 2);
-- `Chưa đo được, làm được trong 2 tuần`: cột 3 ghi cần gì;
-- `Chưa biết cách đo`: cột 3 ghi vì sao. Ô này ghi thật, không giấu.
-
 | Chỉ số | Trạng thái | Số nằm ở đâu / cần gì để đo |
 |---|---|---|
-| <!-- TODO: tên chỉ số trong deck --> | <!-- TODO --> | <!-- TODO --> |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+| Activation Rate – tỷ lệ hoàn thành biên bản đầu tiên | Chưa đo được, làm được trong 2 tuần | Cần ghi nhận sự kiện đăng ký và hoàn thành biên bản đầu tiên trong 24 giờ trên hệ thống analytics. |
+| Weekly Retention – tỷ lệ giữ chân theo tuần | Chưa đo được, làm được trong 2 tuần | Cần theo dõi cohort đăng ký và sự kiện hoàn thành ít nhất một biên bản mỗi tuần. |
+| Trial-to-Paid Conversion – tỷ lệ chuyển từ dùng thử sang trả phí | Chưa đo được, làm được trong 2 tuần | Cần kết nối dữ liệu dùng thử với trạng thái thanh toán thành công từ cổng thanh toán. |
+| Average AI Cost per Paying User – chi phí AI trung bình mỗi người trả phí | Đo được hôm nay | Khối 1: 28.000đ/người/tháng. |
+| Heavy User AI Cost – chi phí AI của nhóm 10% người trả phí dùng nhiều nhất | Đo được hôm nay | Khối 1: 85.000đ/người/tháng. |
+| Free User AI Cost – chi phí AI mỗi người dùng miễn phí | Đo được hôm nay | Khối 1: 2.500đ/người/tháng. |
+| CAC Payback Period – thời gian hoàn vốn chi phí thu hút khách hàng | Đo được hôm nay | Khối 1: CAC 420.000đ, giá 99.000đ và chi phí AI trung bình 28.000đ/người/tháng. Có thể tính từ phần đóng góp trước các chi phí khác. |
+| Monthly Contribution per Paying User – phần đóng góp mỗi người trả phí | Đo được hôm nay | Khối 1: giá gói tháng trừ chi phí AI trung bình = 71.000đ/người/tháng. |
+
+## Nhận định mô hình
+
+Keeply cần ưu tiên khả năng giữ chân người dùng thay vì chỉ tập trung tăng số lượt đăng ký mới. Với sản phẩm ghi biên bản họp, người dùng cần tiếp tục có nhu cầu sử dụng sau lần trải nghiệm đầu tiên.
+
+Bên cạnh đó, chi phí AI phải được theo dõi riêng cho nhóm người dùng có tần suất sử dụng cao. Nếu nhóm này tăng nhanh, doanh thu thuê bao có thể không đủ bù đắp chi phí xử lý AI.
+
+Vì vậy, dashboard cần kết hợp chỉ số báo sớm về kích hoạt và giữ chân, chỉ số vận hành về chi phí AI và chỉ số kết quả về hiệu quả kinh tế của khách hàng.
